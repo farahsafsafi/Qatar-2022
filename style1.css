@@ -1,0 +1,252 @@
+*
+{
+    margin:0;
+    padding: 0;
+}
+
+
+
+
+@font-face {
+    font-family: Qatar;
+    src: url(bold.otf);
+  }
+
+
+body
+{
+    background-image: url("backgroundfinal.png");
+    background-position: center;
+    background-size: cover;
+    font-family: 'Qatar';
+}  
+.container
+{
+    height: 100vh;
+    width : 100%;
+   
+    padding-left: 5%;
+    padding-right: 5%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.container2
+{
+    height: 100vh;
+    width : 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 1%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.navbar
+{
+    width: 100%;
+    height: 15vh;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+
+.logo1
+{
+    width:160px;
+    cursor: pointer;
+}
+
+
+.laeeeb
+{
+    width:60px;
+    cursor: pointer;
+}
+
+nav
+{
+    flex : 1;
+    padding-left: 80px;
+}
+
+nav ul li 
+{
+    display: inline-block;
+    list-style: none;
+    margin: 0px 20px;
+}
+
+nav ul li a
+{
+    text-decoration: none;
+    color: #8D1B3D;
+}
+
+nav ul li a:after
+{
+    content: "";
+    position: absolute;
+    background-color: #8D1B3D;
+    height: 3px;
+    width: 0;
+    left:0;
+    bottom: -10px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    color: #2d000e;
+}
+nav ul li a:hover:after
+{
+    width: 100%;
+}
+
+
+
+.content h1
+{
+    font-size: 60px;
+    font-weight: 100;
+    margin-top: 24px;
+    margin-bottom: 15px;
+    color: #8D1B3D;
+}
+
+.content p
+{
+    font-size: 20px;
+    color: #2d000e;
+}
+
+.content
+{
+    margin-left: 20%;
+    margin-top: -450px;
+    
+}
+
+.content .btn
+{
+    display: inline-block;
+    background: linear-gradient(90deg, rgba(141,27,61,1) 0%, rgba(179,179,179,1) 100%);
+    border-radius: 6px;
+    padding : 10px 20px;
+    box-sizing: border-box;
+    text-decoration: none;
+    color:#fff;
+    box-shadow: 3px 8px 22px rgba(141, 27, 61, 0.156);
+}
+
+.feature
+{
+    height: 90%;
+    position:absolute;
+    bottom: 0;
+    right:0px;
+
+}
+
+.links
+{
+    transform: rotate(-90deg);
+    position:absolute;
+    left:-80px;
+    bottom:180px;
+
+}
+
+.links a 
+{
+    text-decoration: none;
+    color :white;
+    padding-right: 10px;
+    font-size: 14px;
+
+}
+
+.names 
+{
+    width: 130px;
+    height: 110px;
+}
+
+.flags
+{
+    width: 120px;
+    height: 100px;
+}
+
+table
+{
+    width: 800px;
+    box-shadow: -1px 12px 12px -6px rgba(0,0,0,0.5);
+    
+}
+
+table, td ,th
+{
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-collapse: collapse;
+    text-align: center;
+    cursor: pointer;
+
+}
+
+.home{
+    background-color: #8d1b3da4;
+    
+    
+}
+
+th a
+{
+    color: #fff;
+    text-decoration: none;
+}
+
+tr:nth-child(odd)
+{
+    background-color: rgb(207, 207, 207);
+}
+
+tr:nth-child(odd):hover
+{
+    background-color: rgb(169, 169, 169);
+    transform: scale(1.5);
+    transition: transform 300ms ease-in;
+}
+
+tr:nth-child(even)
+{
+    background-color: #9d335356;
+}
+
+tr:nth-child(even):hover
+{
+    background-color: #9d33538a;
+    transform: scale(1.5);
+    transition: transform 300ms ease-in;
+}
+
+.tun,.mar
+{
+    font-size: 2em;
+}
+
+.tableau
+{
+    margin-top: -600px;
+    margin-left: 450px;  
+}
+
+.parcours
+{
+    border-radius: 30px;
+}
+
